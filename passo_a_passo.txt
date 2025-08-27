@@ -1,0 +1,38 @@
+PASSO A PASSO DE CONFIGURAÇÃO DO SISTEMA MESA
+
+1. Copie toda a pasta MESA para o local desejado em seu computador.
+
+2. Abra o arquivo 'config.json' com um editor de texto (ex: VS Code, Notepad).
+   - Edite as áreas, projetos, seções e regras conforme sua necessidade.
+   - Use os exemplos genéricos como base. Remova, adicione ou modifique conforme seu perfil (professor, estudante, profissional, etc).
+   - Salve o arquivo após editar.
+
+3. Certifique-se de que existe a pasta '00_Inbox' dentro da pasta MESA.
+   - Coloque os arquivos que deseja organizar dentro de '00_Inbox'. Subpastas são permitidas.
+
+4. Para iniciar o organizador, execute 'iniciar_organizador.bat' (duplo clique).
+   - Siga o menu: Preflight (verificação), Preview (simulação), Aplicar (organizar), Desfazer (reverter).
+
+5. Os relatórios e logs serão salvos em '80_Compartilhado/logs/'.
+   - Consulte os arquivos CSV e TXT para ver o que foi feito ou simulado.
+
+6. Se precisar desfazer uma organização, execute a opção Desfazer pelo menu ou rode o script 'desfazer_ultima_execucao.ps1'.
+
+7. Para dúvidas, consulte o arquivo 'README.md'.
+
+DICAS:
+- O sistema é universal e pode ser adaptado para qualquer perfil.
+- Não altere os scripts principais, apenas o 'config.json'.
+- Sempre rode o Preview antes de Aplicar para evitar erros.
+- Se faltar alguma pasta, crie manualmente ou rode o script para que seja criada automaticamente.
+
+
+8. CRIAÇÃO AUTOMÁTICA DE PASTAS
+O sistema pode criar todas as pastas necessárias automaticamente na primeira execução do script principal ('organizar_mesa_deep.ps1').
+Se quiser criar manualmente, execute o seguinte comando no PowerShell dentro da pasta MESA:
+
+   powershell -NoProfile -ExecutionPolicy Bypass -File .\organizar_mesa_deep.ps1 -Preflight
+
+Isso garante que todas as pastas definidas no 'config.json' serão criadas antes de organizar os arquivos.
+
+Pronto! Agora você pode organizar seus arquivos de forma personalizada e segura.
